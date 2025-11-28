@@ -1,6 +1,6 @@
 import { useState, useEffect } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
-import { FaQuoteRight, FaPlay, FaStar, FaMapMarkerAlt, FaLinkedin } from 'react-icons/fa';
+import { FaQuoteRight, FaPlay, FaStar, FaLinkedin } from 'react-icons/fa';
 import { useTranslation, Trans } from 'react-i18next';
 
 const Testimonials = () => {
