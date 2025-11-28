@@ -1,11 +1,11 @@
 import { useRef, useState } from 'react';
-import { motion, useScroll, useTransform } from 'framer-motion';
-import { FaUserMd, FaHandshake, FaShieldAlt, FaClock, FaHeart, FaStar, FaArrowRight, FaCheck, FaPlay } from 'react-icons/fa';
+import { motion, useScroll } from 'framer-motion';
+import { FaHandshake, FaShieldAlt, FaClock, FaHeart, FaStar, FaArrowRight, FaCheck, FaPlay } from 'react-icons/fa';
 import VideoModal from '../components/UI/VideoModal';
 
 const Employers = () => {
   const containerRef = useRef(null);
-  const { scrollYProgress } = useScroll({
+  useScroll({
     target: containerRef,
     offset: ["start start", "end end"]
   });

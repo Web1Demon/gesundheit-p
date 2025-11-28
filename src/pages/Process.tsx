@@ -1,5 +1,5 @@
 import { useRef } from 'react';
-import { motion, useScroll, useTransform } from 'framer-motion';
+import { motion, useScroll } from 'framer-motion';
 import { FaFileAlt, FaVideo, FaUserCheck, FaPlaneDeparture, FaLanguage, FaEuroSign, FaPassport, FaCheck } from 'react-icons/fa';
 import { useTranslation, Trans } from 'react-i18next';
 

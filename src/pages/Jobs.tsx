@@ -1,12 +1,12 @@
 import { useRef, useState } from 'react';
-import { motion, useScroll, useTransform } from 'framer-motion';
+import { motion, useScroll } from 'framer-motion';
 import { FaUserNurse, FaStethoscope, FaProcedures, FaHeartbeat, FaSyringe, FaBrain, FaArrowRight, FaClock, FaCalendarAlt, FaCheckCircle } from 'react-icons/fa';
 import { useTranslation, Trans } from 'react-i18next';
 
 const Jobs = () => {
   const { t } = useTranslation();
   const containerRef = useRef(null);
-  const { scrollYProgress } = useScroll({
+  useScroll({
     target: containerRef,
     offset: ["start start", "end end"]
   });
